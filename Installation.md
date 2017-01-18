@@ -32,7 +32,7 @@ cd cluster && sudo make install && cd ../..
 ## Install VP
 
 ```
-git clone https://github.com/peterhurford/vowpal_platypus.git && cd vowpal_platypus && git checkout 1.0.2
+git clone https://github.com/peterhurford/vowpal_platypus.git && cd vowpal_platypus
 sudo python setup.py install && cd ..
 pip install retrying
 ```
