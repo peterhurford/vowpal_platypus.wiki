@@ -1,10 +1,10 @@
-## Install C, Clang
+## Install C, Clang, Pip
 
 ```
 sudo apt-get update
 sudo apt-get -y install build-essential clang-3.5 llvm
 sudo ln -s /usr/bin/clang-3.5 /usr/bin/clang; sudo ln -s /usr/bin/clang++-3.5 /usr/bin/clang++
-sudo apt-get -y install libffi-dev libssl-dev libxml2-dev libxslt1-dev libjpeg8-dev zlib1g-dev
+sudo apt-get -y install libffi-dev libssl-dev libxml2-dev libxslt1-dev libjpeg8-dev zlib1g-dev python-pip
 ```
 
 ## Install VW
