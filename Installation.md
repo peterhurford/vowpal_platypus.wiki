@@ -18,7 +18,7 @@ make && sudo make install && cd ..
 ## Install VP
 
 ```
-sudo apt install python-pip
+sudo apt-get -y install python-pip
 pip install git+https://github.com/peterhurford/vowpal_platypus.git@master
 pip install retrying
 pip install git+https://github.com/uqfoundation/dill.git@master
